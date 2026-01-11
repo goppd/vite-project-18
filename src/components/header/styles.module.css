@@ -1,0 +1,17 @@
+.header {
+  background-color: #3b3c3d;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 35px 250px;
+}
+
+.logo {
+  color: #ffffff;
+  font-size: 24px;
+}
+
+.nav {
+  display: flex;
+  gap: 64px;
+}
