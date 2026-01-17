@@ -1,0 +1,6 @@
+.news img {
+  max-width: 100%;
+  height: auto;
+  object-fit: contain;
+  margin-bottom: 50px;
+}

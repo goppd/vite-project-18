@@ -1,0 +1,17 @@
+.main {
+  padding: 20px 250px;
+}
+
+.main h2 {
+  margin-bottom: 50px;
+}
+
+.products {
+  display: flex;
+  gap: 24px;
+  margin-bottom: 50px;
+}
+
+.products > div {
+  flex: 1;
+}

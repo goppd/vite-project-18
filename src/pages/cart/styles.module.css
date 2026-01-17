@@ -1,0 +1,139 @@
+.cart {
+  padding: 50px 250px;
+  color: rgba(0, 0, 0, 1);
+}
+
+h2 {
+  margin-top: 50px;
+  margin-bottom: 100px;
+  color: rgba(0, 0, 0, 1);
+  font-size: 36px;
+  font-style: bold;
+}
+
+.empty {
+  margin-top: 20px;
+  color: rgba(29, 25, 25, 0.5);
+}
+
+.cartWrapper {
+  display: flex;
+  align-items: flex-start;
+  gap: 100px;
+}
+
+.list {
+  display: flex;
+  flex-direction: column;
+}
+
+.item {
+  display: flex;
+  align-items: center;
+  background-color: white;
+  color: rgba(0, 0, 0, 1);
+  padding: 16px;
+  border-radius: 8px;
+}
+
+.image {
+  width: 197px;
+  height: 90px;
+  object-fit: cover;
+  padding-right: 36px;
+  margin-right: 36px;
+  border-right: 1px solid rgba(0, 0, 0, 0.5);
+}
+
+.info {
+  display: flex;
+  align-items: baseline;
+}
+
+.title {
+  width: 250px;
+  color: rgba(0, 0, 0, 1);
+  font-size: 24px;
+  font-weight: 400;
+}
+
+.price {
+  display: flex;
+  flex-direction: column;
+}
+
+.price p {
+  font-size: 14px;
+  color: rgba(102, 102, 102, 1);
+  margin: 0;
+}
+
+.price span {
+  font-size: 24px;
+  font-weight: 700;
+  color: rgba(0, 0, 0, 1);
+  white-space: nowrap;
+}
+
+.remove {
+  background: none;
+  border: none;
+  cursor: pointer;
+  margin-left: 70px;
+}
+.remove img {
+  width: 30px;
+  height: 30px;
+}
+
+.total {
+  margin-top: 25px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-top: 20px;
+}
+
+.cartSummary h2 {
+  font-size: 36px;
+  font-style: bold;
+  font-weight: 700;
+}
+
+.cartSummary ul {
+  margin-top: 40px;
+  list-style-type: none;
+  padding: 0;
+}
+
+.cartSummary ul li {
+  font-size: 24px;
+  font-weight: 400;
+  margin-bottom: 20px;
+  color: rgba(0, 0, 0, 0.7);
+}
+
+.total {
+  margin-top: 50px;
+  padding-top: 5px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  padding-top: 20px;
+  border-top: 1px solid rgba(0, 0, 0, 0.5);
+}
+
+.total p {
+  margin: 0;
+  font-size: 14px;
+  font-weight: 700;
+  font-style: bold;
+  color: rgba(45, 45, 45, 1);
+}
+
+.total span {
+  margin-top: 12px;
+  font-size: 24px;
+  font-weight: 700;
+  color: rgba(0, 0, 0, 1);
+}
